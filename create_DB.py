@@ -1,18 +1,12 @@
 # from langchain_google_genai import GoogleGenerativeAI,GoogleGenerativeAIEmbeddings
-from langchain_mistralai import ChatMistralAI,MistralAIEmbeddings
 from document_loader.loader import text_loader,pdf_loader,webpage_loader
 from text_splitter.splitters import split_text,split_tokens,split_recursive
-from langchain_core.prompts import ChatPromptTemplate
 from vector_store.DB import VectorStore
 from EmbeddingModel.embedding import EmbeddingModel
 from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatMistralAI(
-    model="mistral-small-2603",
-    temperature=0.7
-)
 
 embedding_model=EmbeddingModel()
 
